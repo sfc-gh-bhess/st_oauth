@@ -1,4 +1,4 @@
-# OAuth component for Streamlit
+# OAuth component for Streamlit 
 
 This Python package implements a "gate" for the Streamlit app
 that will only allow the app to proceed once the user authenticates
